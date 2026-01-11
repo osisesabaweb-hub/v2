@@ -1,0 +1,111 @@
+/* RESET & DASAR */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+/* Overlay hijau ala pengumuman */
+body::before{
+    content:"";
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: linear-gradient(135deg, #4e9d31, #d4e66fc1);
+    z-index: -1;
+}
+
+/* HEADER */
+header{
+    background-color: rgba(51,105,30,0.7);
+    padding-bottom:5px;
+}
+
+/* Top-bar logo + judul */
+.header-top{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:10px 20px;
+    flex-wrap: wrap; /* supaya responsif */
+}
+
+.header-top h1{
+    flex:1;
+    text-align:center;
+    font-size:2rem;
+    margin:0 10px;
+}
+
+.logo-left, .logo-right{
+    width:50px;
+    height:auto;
+}
+
+/* BARIS MENU */
+.header-menu{
+    display:flex;
+    justify-content:center;
+    background-color: rgba(139,195,74,0.9);
+    padding:8px 0;
+    flex-wrap: wrap;
+}
+
+.header-menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    padding:6px 12px;
+    border-radius:6px;
+    transition:0.2s;
+}
+
+.header-menu a:hover{
+    background:#33691e;
+}
+
+/* INFORMASI / HALAMAN UTAMA */
+.informasi{
+    text-align:center;
+    padding:50px 20px;
+    font-size:1.2rem;
+    max-width:900px;
+    margin:auto;
+    background-color: rgba(255,255,255,0.1);
+    border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#33691e;
+    color:white;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {}
+
+header h1 {  
+    font-size: 1.4rem;  
+}  
+
+.logo-left,  
+.logo-right {  
+    width: 45px;  
+}  
+
+main {  
+    padding: 20px 10px;  
+}  
+
+.sekbid {  
+    padding: 16px;  
+}

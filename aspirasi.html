@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirasi Siswa Esaba</title>
+    <link rel="stylesheet" href="aspirasi.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Aspirasi Siswa</h1>
+    <p>Silakan kirim aspirasi atau saran untuk OSIS ESABA.</p>
+
+    <form action="https://formsubmit.co/osisesabaweb@gmail.com" method="POST">
+
+        <input type="hidden" name="_captcha" value="false">
+
+        <label>Nama</label>
+        <input type="text" name="nama" required>
+
+        <label>Kelas</label>
+        <input type="text" name="kelas" required>
+
+        <label>Aspirasi / Saran</label>
+        <textarea name="aspirasi" rows="5" required></textarea>
+
+        <button type="submit">Kirim Aspirasi</button>
+
+    </form>
+
+    <a href="index.html">← Kembali ke Halaman Utama</a>
+
+</div>
+
+</body>
+</html>
